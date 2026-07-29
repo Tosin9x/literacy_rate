@@ -15,4 +15,4 @@ ORDER BY literacy_rate ASC
 LIMIT 20;
 
 
--- Average literacy rate across the continents
+-- Average literacy rate across all continents
