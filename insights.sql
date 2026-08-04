@@ -24,4 +24,4 @@ FROM literacy_rate_tb
 GROUP BY continent
 ORDER BY average_literacy DESC;
 
-
+--
